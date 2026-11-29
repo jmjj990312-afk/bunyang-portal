@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:08+09:00",
+ "updated": "2026-11-29T10:54+09:00",
  "items": [
   {
    "name": "시흥 거모 아테라(시흥거모 A-6BL) 신혼희망타운(공공분양)(본청약)",
@@ -11,60 +11,6 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820015&pblancNo=2026820015"
   },
   {
-   "name": "구미 파크원 데시앙",
-   "region": "경북",
-   "kind": "민영",
-   "start": "2026-11-23",
-   "end": "2026-11-25",
-   "units": 1355,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000536&pblancNo=2026000536"
-  },
-  {
-   "name": "더샵 트리센트(조합원 자격상실 세대분)",
-   "region": "부산",
-   "kind": "민영",
-   "start": "2026-11-23",
-   "end": "2026-11-25",
-   "units": 103,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000563&pblancNo=2026000563"
-  },
-  {
-   "name": "두산위브 트레지움 익산",
-   "region": "전북",
-   "kind": "민영",
-   "start": "2026-11-23",
-   "end": "2026-11-25",
-   "units": 251,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000559&pblancNo=2026000559"
-  },
-  {
-   "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
-   "region": "경기",
-   "kind": "국민",
-   "start": "2026-11-23",
-   "end": "2026-11-25",
-   "units": 548,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000457&pblancNo=2026000457"
-  },
-  {
-   "name": "아르뮤제자이",
-   "region": "경기",
-   "kind": "민영",
-   "start": "2026-11-23",
-   "end": "2026-11-25",
-   "units": 984,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576"
-  },
-  {
-   "name": "엘리프 논산 디에디션",
-   "region": "충남",
-   "kind": "민영",
-   "start": "2026-11-23",
-   "end": "2026-11-25",
-   "units": 499,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000540&pblancNo=2026000540"
-  },
-  {
    "name": "해링턴 플레이스 문래",
    "region": "서울",
    "kind": "민영",
@@ -72,24 +18,6 @@
    "end": "2026-11-26",
    "units": 218,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560"
-  },
-  {
-   "name": "호반써밋 초량",
-   "region": "부산",
-   "kind": "민영",
-   "start": "2026-11-23",
-   "end": "2026-11-25",
-   "units": 236,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000566&pblancNo=2026000566"
-  },
-  {
-   "name": "화정1지구 아르엘",
-   "region": "울산",
-   "kind": "민영",
-   "start": "2026-11-23",
-   "end": "2026-11-25",
-   "units": 802,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000558&pblancNo=2026000558"
   },
   {
    "name": "경희궁 에피트",
