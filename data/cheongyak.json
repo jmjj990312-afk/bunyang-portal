@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:46+09:00",
+ "updated": "2026-12-03T01:37+09:00",
  "items": [
   {
    "name": "경희궁 에피트",
@@ -189,6 +189,15 @@
    "end": "2026-12-09",
    "units": 1968,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588"
+  },
+  {
+   "name": "의왕역 한신더휴(조합원 취소분)",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2026-12-14",
+   "end": "2026-12-17",
+   "units": 16,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618"
   }
  ]
 }
