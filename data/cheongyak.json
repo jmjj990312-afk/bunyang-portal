@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:48+09:00",
+ "updated": "2026-12-12T19:54+09:00",
  "items": [
   {
    "name": "경북도청 푸르지오 퍼스티온",
@@ -144,6 +144,78 @@
    "end": "2026-12-18",
    "units": 544,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
+  },
+  {
+   "name": "e편한세상 센텀 리버루체",
+   "region": "부산",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 259,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624"
+  },
+  {
+   "name": "남한산성입구역 한신더휴 아르크엘",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-24",
+   "units": 140,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610"
+  },
+  {
+   "name": "대신 해모로 클래시움",
+   "region": "부산",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 258,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609"
+  },
+  {
+   "name": "더루나스535",
+   "region": "광주",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 173,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447"
+  },
+  {
+   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "units": 3,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635"
+  },
+  {
+   "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+   "region": "경기",
+   "kind": "국민",
+   "start": "2026-12-21",
+   "end": "2027-01-05",
+   "units": 301,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
+  },
+  {
+   "name": "양정엘리온",
+   "region": "부산",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 70,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606"
+  },
+  {
+   "name": "힐스테이트 울산역리버포레",
+   "region": "울산",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 436,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629"
   }
  ]
 }
