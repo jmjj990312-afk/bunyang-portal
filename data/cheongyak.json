@@ -1,4 +1,131 @@
 {
- "updated": "2026-12-16T00:18+09:00",
- "items": []
+ "updated": "2026-12-16T18:27+09:00",
+ "items": [
+  {
+   "name": "서초 롯데캐슬 아트팰리스",
+   "region": "서울",
+   "kind": "민영",
+   "start": "2026-12-14",
+   "end": "2026-12-17",
+   "units": 146,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
+  },
+  {
+   "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "units": 5,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619"
+  },
+  {
+   "name": "용인반도체클러스터 라온프라이빗 파크원",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2026-12-14",
+   "end": "2026-12-17",
+   "units": 564,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595"
+  },
+  {
+   "name": "의왕역 한신더휴(조합원 취소분)",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2026-12-14",
+   "end": "2026-12-17",
+   "units": 16,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618"
+  },
+  {
+   "name": "의정부법조타운지구 S1블록 공공분양주택",
+   "region": "경기",
+   "kind": "국민",
+   "start": "2026-12-15",
+   "end": "2026-12-18",
+   "units": 354,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621"
+  },
+  {
+   "name": "의정부법조타운지구 S3블록 공공분양주택",
+   "region": "경기",
+   "kind": "국민",
+   "start": "2026-12-15",
+   "end": "2026-12-18",
+   "units": 544,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
+  },
+  {
+   "name": "e편한세상 센텀 리버루체",
+   "region": "부산",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 259,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624"
+  },
+  {
+   "name": "남한산성입구역 한신더휴 아르크엘",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-24",
+   "units": 140,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610"
+  },
+  {
+   "name": "대신 해모로 클래시움",
+   "region": "부산",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 258,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609"
+  },
+  {
+   "name": "더루나스535",
+   "region": "광주",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 173,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447"
+  },
+  {
+   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "units": 3,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635"
+  },
+  {
+   "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+   "region": "경기",
+   "kind": "국민",
+   "start": "2026-12-21",
+   "end": "2027-01-05",
+   "units": 301,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
+  },
+  {
+   "name": "양정엘리온",
+   "region": "부산",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 70,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606"
+  },
+  {
+   "name": "힐스테이트 울산역리버포레",
+   "region": "울산",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 436,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629"
+  }
+ ]
 }
