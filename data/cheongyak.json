@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:27+09:00",
+ "updated": "2026-12-17T10:43+09:00",
  "items": [
   {
    "name": "서초 롯데캐슬 아트팰리스",
@@ -117,6 +117,15 @@
    "end": "2026-12-23",
    "units": 70,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606"
+  },
+  {
+   "name": "영등 해모로 에클라임",
+   "region": "전북",
+   "kind": "민영",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 393,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634"
   },
   {
    "name": "힐스테이트 울산역리버포레",
