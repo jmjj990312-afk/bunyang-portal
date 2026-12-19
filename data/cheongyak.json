@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:17+09:00",
+ "updated": "2026-12-19T09:09+09:00",
  "items": [
   {
    "name": "서초 롯데캐슬 아트팰리스",
@@ -9,15 +9,6 @@
    "end": "2026-12-17",
    "units": 146,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
-  },
-  {
-   "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
-   "region": "경기",
-   "kind": "민영",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "units": 5,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619"
   },
   {
    "name": "용인반도체클러스터 라온프라이빗 파크원",
@@ -164,6 +155,24 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
   },
   {
+   "name": "검단 서해그랑블 라비에",
+   "region": "인천",
+   "kind": "민영",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "units": 620,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
+  },
+  {
+   "name": "괴정역 푸르지오 더 센트럴",
+   "region": "부산",
+   "kind": "민영",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "units": 228,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620"
+  },
+  {
    "name": "대전도안 라온프라이빗",
    "region": "대전",
    "kind": "민영",
@@ -171,6 +180,51 @@
    "end": "2026-12-30",
    "units": 264,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623"
+  },
+  {
+   "name": "수원당수지구 B-3블록 공공분양주택",
+   "region": "경기",
+   "kind": "국민",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "units": 394,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
+  },
+  {
+   "name": "에르노 클래식 청주",
+   "region": "충북",
+   "kind": "민영",
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "units": 612,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569"
+  },
+  {
+   "name": "엘리프 진주",
+   "region": "경남",
+   "kind": "민영",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "units": 588,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641"
+  },
+  {
+   "name": "영종에테르자이르네",
+   "region": "인천",
+   "kind": "민영",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "units": 438,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
+  },
+  {
+   "name": "지웰 엘리움 양주 덕계역(2회차)",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "units": 240,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642"
   }
  ]
 }
