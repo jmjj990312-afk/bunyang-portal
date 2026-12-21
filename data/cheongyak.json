@@ -1,33 +1,6 @@
 {
- "updated": "2026-12-20T08:45+09:00",
+ "updated": "2026-12-21T09:15+09:00",
  "items": [
-  {
-   "name": "서초 롯데캐슬 아트팰리스",
-   "region": "서울",
-   "kind": "민영",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "units": 146,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
-  },
-  {
-   "name": "용인반도체클러스터 라온프라이빗 파크원",
-   "region": "경기",
-   "kind": "민영",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "units": 564,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595"
-  },
-  {
-   "name": "의왕역 한신더휴(조합원 취소분)",
-   "region": "경기",
-   "kind": "민영",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "units": 16,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618"
-  },
   {
    "name": "의정부법조타운지구 S1블록 공공분양주택",
    "region": "경기",
