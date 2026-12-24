@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:07+09:00",
+ "updated": "2026-12-24T10:13+09:00",
  "items": [
   {
    "name": "e편한세상 센텀 리버루체",
@@ -189,6 +189,15 @@
    "end": "2027-01-06",
    "units": 39,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
+  },
+  {
+   "name": "영등포자이 디그니티(조합원 취소분)",
+   "region": "서울",
+   "kind": "민영",
+   "start": "2027-01-04",
+   "end": "2027-01-06",
+   "units": 4,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651"
   }
  ]
 }
