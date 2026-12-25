@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:13+09:00",
+ "updated": "2026-12-25T10:08+09:00",
  "items": [
   {
    "name": "e편한세상 센텀 리버루체",
@@ -191,6 +191,24 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
   },
   {
+   "name": "디에이치 반포124",
+   "region": "서울",
+   "kind": "민영",
+   "start": "2027-01-04",
+   "end": "2027-01-07",
+   "units": 1801,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608"
+  },
+  {
+   "name": "서대문포레스트힐 중앙하이츠",
+   "region": "서울",
+   "kind": "민영",
+   "start": "2027-01-04",
+   "end": "2027-01-07",
+   "units": 77,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652"
+  },
+  {
    "name": "영등포자이 디그니티(조합원 취소분)",
    "region": "서울",
    "kind": "민영",
@@ -198,6 +216,15 @@
    "end": "2027-01-06",
    "units": 4,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651"
+  },
+  {
+   "name": "천안역 파크드림 리센트",
+   "region": "충남",
+   "kind": "민영",
+   "start": "2027-01-18",
+   "end": "2027-01-20",
+   "units": 267,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534"
   }
  ]
 }
