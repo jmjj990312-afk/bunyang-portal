@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:43+09:00",
+ "updated": "2026-12-29T12:30+09:00",
  "items": [
   {
    "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
@@ -117,6 +117,15 @@
    "end": "2027-01-06",
    "units": 4,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651"
+  },
+  {
+   "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2027-01-07",
+   "end": "2027-01-11",
+   "units": 52,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636"
   },
   {
    "name": "천안역 파크드림 리센트",
