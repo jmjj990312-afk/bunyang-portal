@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:47+09:00",
+ "updated": "2026-12-31T10:31+09:00",
  "items": [
   {
    "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
@@ -128,6 +128,24 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636"
   },
   {
+   "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+   "region": "경기",
+   "kind": "민영",
+   "start": "2027-01-11",
+   "end": "2027-01-13",
+   "units": 734,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647"
+  },
+  {
+   "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+   "region": "경기",
+   "kind": "국민",
+   "start": "2027-01-11",
+   "end": "2027-01-19",
+   "units": 357,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016"
+  },
+  {
    "name": "천안역 파크드림 리센트",
    "region": "충남",
    "kind": "민영",
@@ -135,6 +153,24 @@
    "end": "2027-01-20",
    "units": 267,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534"
+  },
+  {
+   "name": "고양창릉지구 S-2블록 공공분양주택",
+   "region": "경기",
+   "kind": "국민",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "units": 773,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656"
+  },
+  {
+   "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+   "region": "경기",
+   "kind": "국민",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "units": 284,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655"
   }
  ]
 }
